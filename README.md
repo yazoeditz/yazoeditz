@@ -1,10 +1,10 @@
 # Hey, I'm Yousef
 
+**Portfolio:** [yousefhaytham.github.io](https://yousefhaytham.github.io) · **Resume:** [PDF](https://yousefhaytham.github.io/Yousef_Haytham_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/yousefhaytham)
+
 I'm a software engineer from Cairo. I finished my Software Engineering degree at AASTMT in 2026 (it's a dual degree with the University of Northampton), and these days I mostly work on mobile apps and on getting AI models to run on the phone itself instead of a server.
 
 I'm looking for a junior role, ideally full-stack mobile (Flutter + Python/FastAPI), but also Flutter, backend, AI engineering or automation. Cairo, remote, or somewhere I'd relocate to.
-
-**Portfolio:** [yazoeditz.github.io](https://yazoeditz.github.io) · **Resume:** [1-page PDF](https://yazoeditz.github.io/Yousef_Haytham_Resume.pdf)
 
 ## What I've been working on
 
@@ -22,10 +22,10 @@ Mostly Flutter and Dart for mobile, and Python with FastAPI on the backend (plus
 
 - [hand-gesture-recognition-mediapipe](https://github.com/yazoeditz/hand-gesture-recognition-mediapipe): real-time ASL and Arabic sign language detection using MediaPipe and TensorFlow Lite, built on top of kinivi's project.
 - [AlMasryMarket](https://github.com/yazoeditz/AlMasryMarket): a supermarket management system in R/Shiny, from our El Mahdi Market university project.
-- [yazoeditz.github.io](https://github.com/yazoeditz/yazoeditz.github.io): my portfolio site, with case studies for EchoSense, El Mahdi Market and Eshara.
+- [yousefhaytham.github.io](https://github.com/yousefhaytham/yousefhaytham.github.io): my portfolio site, with case studies for EchoSense, El Mahdi Market and Eshara.
 
-Most of my real work lives in private repos, so this page is a bit quiet. The [EchoSense case study](https://yazoeditz.github.io/projects/echosense.html) shows how it was built, and I'm happy to walk through any of it.
+Most of my real work lives in private repos, so this page is a bit quiet. The [EchoSense case study](https://yousefhaytham.github.io/projects/echosense.html) shows how it was built, and I'm happy to walk through any of it.
 
 ## Contact
 
-[Portfolio](https://yazoeditz.github.io) · [LinkedIn](https://www.linkedin.com/in/yousefhaytham) · yazoeditz@gmail.com
+[Portfolio](https://yousefhaytham.github.io) · [LinkedIn](https://www.linkedin.com/in/yousefhaytham) · yazoeditz@gmail.com
